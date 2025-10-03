@@ -1,0 +1,50 @@
+@use '../variables' as *;
+
+// Layout контейнер
+.container {
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 0 32px;
+  width: 100%;
+}
+
+// Главная страница
+.main-page {
+  width: 100%;
+  padding: 64px 0 95.6px;
+  background-color: $white;
+  position: relative; // Для абсолютного позиционирования aside
+
+  .container {
+    display: flex;
+    position: relative;
+  }
+
+  &__content {
+    width: calc(100% - 468px);
+    padding-right: 32px;
+    border-right: 1px solid $dark-blue;
+  }
+
+  &__aside {
+    width: 468px;
+    padding-left: 32px;
+    will-change: transform;
+    backface-visibility: hidden;
+    transition: transform 0.1s ease-out;
+    position: absolute;
+    top: 0;
+    right: 32px;
+    height: 100%;
+    overflow-y: hidden;
+    transform: translateY(0px);
+  }
+}
+
+// Темная секция главной страницы
+.main-page-dark {
+  width: 100%;
+  background-color: $dark-blue;
+  padding: 64px 0;
+  overflow: hidden;
+}

@@ -1,0 +1,73 @@
+@use '../../../scss/variables' as *;
+@use '../../../scss/mixins' as *;
+
+.filter-panel {
+    padding-top: 80px;
+    &__content {
+        display: flex;
+        gap: 8px;
+    }
+    &__item {
+        padding: 12px 14px 12px 20px;
+        display: flex;
+        gap: 8px;
+        font-size: 15px;
+        font-weight: 500;
+        line-height: 22px;
+        text-transform: uppercase;
+        color: #161333;
+        border-radius: 6px;
+        position: relative;
+        cursor: pointer;
+    }
+    &__item:hover {
+        background-color: #E8F6FF;
+    }
+    &__item.active {
+        background-color: #E8F6FF;
+    }
+    &__item.active .arrow {
+        transform: rotate(180deg);
+    }
+
+    &__list {
+        background-color: #E8F6FF;
+        border-radius: 6px;
+        padding: 24px;
+        display: none;
+        flex-direction: column;
+        gap: 12px;
+        width: 360px;
+        position: absolute;
+        top: 54px;
+        left: 0;
+        z-index: 1000; 
+    }
+    &__item.active &__list {
+        display: flex;
+    }
+    &__list-item {
+        font-size: 15px;
+        font-weight: 500;
+        line-height: 22px;
+        text-transform: uppercase;
+        color: #161333;
+        display: flex;
+        gap: 24px;
+    }
+    &__list-item:hover {
+        color: #3D61F3;
+    }
+    &__list-item-text {
+        width: 100%;
+    }
+    &__list-item-close {
+        display: none;
+    }
+    &__list-item.active &__list-item-text {
+        color: #3D61F3;
+    }
+    &__list-item.active &__list-item-close {
+        display: unset;
+    }
+}

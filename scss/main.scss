@@ -1,0 +1,27 @@
+// Импорт переменных и миксинов
+@use 'variables' as *;
+@use 'mixins' as *;
+
+// Импорт базовых стилей
+@use 'base/fonts';
+@use 'base/reset';
+@use 'base/buttons';
+
+// Импорт layout
+@use 'layout/main-block';
+
+// Импорт UI
+@use 'ui/ui';
+@use 'ui/slider-nav';
+
+// Импорт компонентов
+@use '../components/main/main-blue-slider/main-blue-slider';
+@use '../components/main/news-aside/news-aside';
+@use '../components/main/main-banner/main-banner';
+@use '../components/main/main-in-numbers/main-in-numbers';
+@use '../components/main/main-checks/main-checks';
+@use '../components/main/main-audit/main-audit';
+@use '../components/main/main-report/main-report';
+@use '../components/FederalBudgetAudit/FederalBudgetAudit-fitler/FederalBudgetAudit-filter';
+@use '../components/FederalBudgetAudit/FederalBudgetAudit-auditing-card/FederalBudgetAudit-auditing-card';
+@use '../components/FederalBudgetAudit/FederalBudgetAudit-manager/FederalBudgetAudit-manager'

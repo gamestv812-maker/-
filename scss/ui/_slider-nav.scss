@@ -1,0 +1,77 @@
+@use '../variables' as *;
+@use '../mixins' as *;
+
+// Общие стили для навигации слайдеров
+.slider-nav {
+  @include flex(center);
+  gap: 4px;
+  margin-left: auto;
+
+  &__btn {
+    @include flex(center, center);
+    width: 44px;
+    height: 44px;
+    border-radius: 6px;
+    transition: $transition-default;
+
+    &--blue {
+      background-color: $blue-sky;
+      color: $dark-blue;
+
+      &.swiper-button-disabled {
+        color: rgba($dark-blue, 0.4);
+      }
+
+      @include hover(pointer) {
+        &:not(.swiper-button-disabled) {
+          background-color: $bright-blue;
+          color: $blue-sky;
+        }
+      }
+    }
+
+    &--dark-blue {
+      background-color: rgba($blue-sky, 0.16);
+      color: $white;
+
+      &.swiper-button-disabled {
+        color: rgba($white, 0.5);
+      }
+
+      @include hover(pointer) {
+        &:not(.swiper-button-disabled) {
+          background-color: $blue-sky;
+          color: $dark-blue;
+        }
+      }
+    }
+  }
+
+  &__icon {
+    width: 20px;
+    height: 22px;
+    color: currentColor;
+    transition: $transition-default;
+  }
+}
+
+.swiper-pagination-bullet {
+  width: 6px;
+  height: 6px;
+  background: rgba($dark-blue, 0.16);
+  opacity: 1;
+
+  &-active {
+    background: $dark-blue;
+  }
+}
+
+.swiper-pagination--dark {
+  .swiper-pagination-bullet {
+    background: #ABABF554;
+
+    &-active {
+      background: $bright-blue;
+    }
+  }
+}

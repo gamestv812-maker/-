@@ -1,0 +1,170 @@
+@use '../../../scss/variables' as *;
+@use '../../../scss/mixins' as *;
+
+.news-aside {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+  height: 100%;
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  &__item-title {
+    font-size: 22px;
+    font-weight: 470;
+    line-height: 26px;
+    letter-spacing: -0.44px;
+    color: $dark-blue;
+
+    @include hover(pointer) {
+      color: $bright-blue;
+    }
+
+    &:visited {
+      opacity: 0.6;
+    }
+  }
+
+  &__item-image {
+    width: 100%;
+    aspect-ratio: 284.8/176.8;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+}
+
+.news-aside-slider {
+  position: relative;
+  height: 388px;
+  padding: 32px 24px 60px;
+  background-color: $blue-light;
+  overflow: hidden;
+
+  .category-date {
+    margin-bottom: 16px;
+  }
+
+  &__container {
+    position: relative;
+    height: 100%;
+    width: 100%;
+  }
+
+  &__slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    opacity: 0;
+    transform: translateX(100%);
+    transition: all 0.5s ease-in-out;
+
+    &.active {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    &.prev {
+      transform: translateX(-100%);
+    }
+  }
+
+  &__title {
+    font-size: 22px;
+    font-weight: 470;
+    line-height: 26px;
+    letter-spacing: -0.44px;
+    color: $dark-blue;
+  }
+
+  &__description {
+    margin-top: 16px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: -0.44px;
+    flex-grow: 1;
+  }
+
+  .link {
+    display: block;
+    width: fit-content;
+    margin-top: 16px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: -0.44px;
+    color: $bright-blue;
+    text-decoration: none;
+    transition: $transition-default;
+
+    @include hover(pointer) {
+      color: $dark-blue;
+      text-decoration: underline;
+    }
+  }
+
+  &__navigation {
+    position: absolute;
+    bottom: 16px;
+    left: 24px;
+    right: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__pagination {
+    @include flex(center, center);
+    gap: 8px;
+    width: 100%;
+  }
+
+  &__progress-bar {
+    width: 100%;
+    height: 3px;
+    background-color: rgba($dark-blue, 0.2);
+    border-radius: 2px;
+    cursor: pointer;
+    overflow: hidden;
+    position: relative;
+
+    &.active {
+      .news-aside-slider__progress-fill {
+        animation: progressFill 7s linear forwards;
+      }
+    }
+
+    @include hover(pointer) {
+      background-color: rgba($dark-blue, 0.4);
+    }
+  }
+
+  &__progress-fill {
+    width: 0;
+    height: 100%;
+    background-color: $bright-blue;
+    border-radius: 2px;
+    transition: width 0.3s ease;
+  }
+}
+
+@keyframes progressFill {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}

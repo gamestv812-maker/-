@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="/scss/main.scss">
+    <title>Счет-палата</title>
+
+    <!-- Импорт плагина SVG иконок -->
+    <script type="module">
+        import 'virtual:svg-icons-register'
+    </script>
+</head>
+<body>
+
+<div class="main-page">
+    <div class="container">
+        <div class="main-page__content">
+            <!--Большой голубой слайдер-->
+            <div class="main-blue-slider">
+
+                <div class="swiper main-blue-slider-swiper">
+                    <div class="swiper-wrapper main-blue-slider__container">
+                        <div class="swiper-slide main-blue-slider__slide">
+                            <div class="main-blue-slider__head">
+                                <div class="category-date">
+                                    <div class="category-date__category">
+                                        Новости
+                                    </div>
+                                    <div class="category-date__date">
+                                        17 июля 2025
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="main-blue-slider__title">
+                                Цифровизация образования<br>Бюллетень №6
+                            </div>
+                            <div class="main-blue-slider__subtitle">
+                                Тема номера – цифровизация образования
+                            </div>
+                            <div class="main-blue-slider-links">
+                                <a href="#" class="main-blue-slider-links__item">
+                                    <svg class="main-blue-slider-links__icon">
+                                        <use href="#icon-arrow-right"></use>
+                                    </svg>
+                                    <span>Расходы на капитальные вложения</span>
+                                </a>
+                                <a href="#" class="main-blue-slider-links__item">
+                                    <svg class="main-blue-slider-links__icon">
+                                        <use href="#icon-arrow-right"></use>
+                                    </svg>
+                                    <span>Доходы от инвестиций</span>
+                                </a>
+                                <a href="#" class="main-blue-slider-links__item">
+                                    <svg class="main-blue-slider-links__icon">
+                                        <use href="#icon-arrow-right"></use>
+                                    </svg>
+                                    <span>Закрыть бюллетень</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide main-blue-slider__slide">
+                            <div class="main-blue-slider__head">
+                                <div class="category-date">
+                                    <div class="category-date__category">
+                                        Аналитика
+                                    </div>
+                                    <div class="category-date__date">
+                                        15 июля 2025
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="main-blue-slider__title">
+                                Государственные закупки<br>Бюллетень №5
+                            </div>
+                            <div class="main-blue-slider__subtitle">
+                                Анализ эффективности государственных закупок за 2024 год
+                            </div>
+                            <div class="main-blue-slider-links">
+                                <a href="#" class="main-blue-slider-links__item">
+                                    <svg class="main-blue-slider-links__icon">
+                                        <use href="#icon-arrow-right"></use>
+                                    </svg>
+                                    <span>Контрактная система</span>
+                                </a>
+                                <a href="#" class="main-blue-slider-links__item">
+                                    <svg class="main-blue-slider-links__icon">
+                                        <use href="#icon-arrow-right"></use>
+                                    </svg>
+                                    <span>Экономия бюджетных средств</span>
+                                </a>
+                                <a href="#" class="main-blue-slider-links__item">
+                                    <svg class="main-blue-slider-links__icon">
+                                        <use href="#icon-arrow-right"></use>
+                                    </svg>
+                                    <span>Читать бюллетень</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide main-blue-slider__slide">
+                            <div class="main-blue-slider__head">
+                                <div class="category-date">
+                                    <div class="category-date__category">
+                                        Отчеты
+                                    </div>
+                                    <div class="category-date__date">
+                                        10 июля 2025
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="main-blue-slider__title">
+                                Социальная политика<br>Бюллетень №4
+                            </div>
+                            <div class="main-blue-slider__subtitle">
+                                Оценка результативности социальных программ
+                            </div>
+                            <div class="main-blue-slider-links">
+                                <a href="#" class="main-blue-slider-links__item">
+                                    <svg class="main-blue-slider-links__icon">
+                                        <use href="#icon-arrow-right"></use>
+                                    </svg>
+                                    <span>Социальные выплаты</span>
+                                </a>
+                                <a href="#" class="main-blue-slider-links__item">
+                                    <svg class="main-blue-slider-links__icon">
+                                        <use href="#icon-arrow-right"></use>
+                                    </svg>
+                                    <span>Демографическая политика</span>
+                                </a>
+                                <a href="#" class="main-blue-slider-links__item">
+                                    <svg class="main-blue-slider-links__icon">
+                                        <use href="#icon-arrow-right"></use>
+                                    </svg>
+                                    <span>Скачать отчет</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="main-blue-slider__bottom">
+                    <div class="btn btn-blue-sky main-blue-slider__btn-all">
+                        Все Бюллетени СП РФ
+                    </div>
+                    <div class="slider-nav">
+                        <div class="slider-nav__btn slider-nav__btn--blue main-blue-slider-prev">
+                            <svg class="slider-nav__icon">
+                                <use href="#icon-slider-left"></use>
+                            </svg>
+                        </div>
+                        <div class="slider-nav__btn slider-nav__btn--blue main-blue-slider-next">
+                            <svg class="slider-nav__icon">
+                                <use href="#icon-slider-right"></use>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!--Серый баннер-->
+            <a href="#" class="main-banner">
+                <div class="main-banner__content">
+                    <div class="main-banner__title">VII Международный Муниципальный Форум стран БРИКС</div>
+                    <div class="main-banner__text">20-21 ноября в Санкт-Петербурге пройдет VII Международный
+                        Муниципальный Форум стран БРИКС
+                    </div>
+                </div>
+                <div class="main-banner__image">
+                    <img src="/assets/images/main-banner-logo.png" alt="main-banner">
+                </div>
+            </a>
+
+            <!--Слайдер счетная палата в цифрах-->
+            <div class="main-in-numbers">
+                <div class="main-in-numbers__header">
+                    <div class="main-in-numbers__title">Счетная палата в цифрах</div>
+                    <div class="slider-nav">
+                        <div class="slider-nav__btn slider-nav__btn--blue main-in-numbers-prev">
+                            <svg class="slider-nav__icon">
+                                <use href="#icon-slider-left"></use>
+                            </svg>
+                        </div>
+                        <div class="slider-nav__btn slider-nav__btn--blue main-in-numbers-next">
+                            <svg class="slider-nav__icon">
+                                <use href="#icon-slider-right"></use>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper main-in-numbers-slider">
+                    <div class="swiper-wrapper main-in-numbers-slider__container">
+
+                        <div class="swiper-slide main-in-numbers-slider__item">
+                            <div class="main-in-numbers-slider__number">
+                                140 437
+                            </div>
+                            <div class="swiper-slide main-in-numbers-slider__content">
+                                млрд рублей составляет ВВП страны на начало 2025 г. согласно <a href="#">Оперативному
+                                докладу за 2024 год</a>
+                            </div>
+                            <div class="main-in-numbers-slider__category">
+                                аудит федерального бюджета
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide main-in-numbers-slider__item">
+                            <div class="main-in-numbers-slider__number">
+                                8,6%
+                            </div>
+                            <div class="main-in-numbers-slider__content">
+                                Составляет инфляция на 01.10.2024 согласно <a href="#">Оперативному докладу за 2024
+                                год</a>
+                            </div>
+                            <div class="main-in-numbers-slider__category">
+                                аудит федерального бюджета
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide main-in-numbers-slider__item">
+                            <div class="main-in-numbers-slider__number">
+                                2 464
+                            </div>
+                            <div class="main-in-numbers-slider__content">
+                                рекомендации Счетной палаты были выданы по итогам контрольных и
+                                экспертно-аналитических мероприятий
+                            </div>
+                            <div class="main-in-numbers-slider__category">
+                                база рекомендаций
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide main-in-numbers-slider__item">
+                            <div class="main-in-numbers-slider__number">
+                                95,2%
+                            </div>
+                            <div class="main-in-numbers-slider__content">
+                                составляет уровень исполнения федерального бюджета по доходам за 2024 год
+                            </div>
+                            <div class="main-in-numbers-slider__category">
+                                исполнение бюджета
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide main-in-numbers-slider__item">
+                            <div class="main-in-numbers-slider__number">
+                                1 247
+                            </div>
+                            <div class="main-in-numbers-slider__content">
+                                контрольных и экспертно-аналитических мероприятий проведено в 2024 году
+                            </div>
+                            <div class="main-in-numbers-slider__category">
+                                контрольная деятельность
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide main-in-numbers-slider__item">
+                            <div class="main-in-numbers-slider__number">
+                                89,3%
+                            </div>
+                            <div class="main-in-numbers-slider__content">
+                                рекомендаций Счетной палаты было выполнено или принято к исполнению
+                            </div>
+                            <div class="main-in-numbers-slider__category">
+                                эффективность рекомендаций
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="main-in-numbers__footer">
+                    <div class="btn btn-blue-sky main-in-numbers__btn-all">
+                        Деятельность счетной палаты
+                    </div>
+                    <div class="swiper-pagination main-in-numbers-pagination"></div>
+                </div>
+            </div>
+        </div>
+        <div class="main-page__aside">
+            <!--Асайд с новостями-->
+            <div class="news-aside">
+                <div class="news-aside__item">
+                    <a href="#" class="news-aside__item-title">
+                        Бюджет – 2024: Счетная палата признала достоверным отчет Правительства об исполнении
+                        федерального бюджета за 2024 год
+                    </a>
+                    <div class="news-aside__item-image">
+                        <img src="/assets/images/main-news-image.png" alt="main-banner">
+                    </div>
+                    <div class="category-date">
+                        <div class="category-date__category">
+                            Новости
+                        </div>
+                        <div class="category-date__date">
+                            17 июля 2025
+                        </div>
+                    </div>
+                </div>
+                <div class="news-aside__item">
+                    <a href="#" class="news-aside__item-title">
+                        Бюджет – 2024: Счетная палата признала достоверным отчет Правительства об исполнении
+                        федерального бюджета за 2024 год
+                    </a>
+                    <div class="category-date">
+                        <div class="category-date__category">
+                            Новости
+                        </div>
+                        <div class="category-date__date">
+                            17 июля 2025
+                        </div>
+                    </div>
+                </div>
+                <div class="news-aside__item">
+                    <a href="#" class="news-aside__item-title">
+                        Бюджет – 2024: Счетная палата признала достоверным отчет Правительства об исполнении
+                        федерального бюджета за 2024 год
+                    </a>
+                    <div class="category-date">
+                        <div class="category-date__category">
+                            Новости
+                        </div>
+                        <div class="category-date__date">
+                            17 июля 2025
+                        </div>
+                    </div>
+                </div>
+                <!--Голубой слайдер в асайде-->
+                <div class="news-aside-slider">
+                    <div class="news-aside-slider__container">
+                        <div class="news-aside-slider__slide active">
+                            <div class="category-date">
+                                <div class="category-date__category">
+                                    ПРЕСС-РЕЛИЗ
+                                </div>
+                                <div class="category-date__date">
+                                    26 июня 2025
+                                </div>
+                            </div>
+                            <div class="news-aside-slider__title">
+                                Опубликован Бюллетень Счетной палаты № 6
+                            </div>
+                            <div class="news-aside-slider__description">
+                                Новый выпуск Бюллетеня Счетной палаты посвящен вопросам цифровизации образования.
+                            </div>
+                            <a href="#" class="link">Подробнее</a>
+                        </div>
+
+                        <div class="news-aside-slider__slide">
+                            <div class="category-date">
+                                <div class="category-date__category">
+                                    Новости
+                                </div>
+                                <div class="category-date__date">
+                                    25 июня 2025
+                                </div>
+                            </div>
+                            <div class="news-aside-slider__title">
+                                Счетная палата проверила эффективность госпрограмм
+                            </div>
+                            <div class="news-aside-slider__description">
+                                Аудиторы оценили результативность реализации государственных программ в сфере
+                                образования и здравоохранения.
+                            </div>
+                            <a href="#" class="link">Читать далее</a>
+                        </div>
+
+                        <div class="news-aside-slider__slide">
+                            <div class="news-aside-slider__title">
+                                Поздравляем с Днем России!
+                            </div>
+                            <div class="news-aside-slider__description">
+                                Счетная палата Российской Федерации поздравляет всех граждан с государственным
+                                праздником - Днем России. Желаем процветания нашей стране и благополучия каждой семье!
+                            </div>
+                        </div>
+
+                        <div class="news-aside-slider__slide">
+                            <div class="category-date">
+                                <div class="category-date__category">
+                                    Аналитика
+                                </div>
+                                <div class="category-date__date">
+                                    24 июня 2025
+                                </div>
+                            </div>
+                            <div class="news-aside-slider__title">
+                                Мониторинг исполнения бюджета за I полугодие
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="news-aside-slider__navigation">
+                        <div class="news-aside-slider__pagination">
+                            <div class="news-aside-slider__progress-bar active" data-slide="0">
+                                <div class="news-aside-slider__progress-fill"></div>
+                            </div>
+                            <div class="news-aside-slider__progress-bar" data-slide="1">
+                                <div class="news-aside-slider__progress-fill"></div>
+                            </div>
+                            <div class="news-aside-slider__progress-bar" data-slide="2">
+                                <div class="news-aside-slider__progress-fill"></div>
+                            </div>
+                            <div class="news-aside-slider__progress-bar" data-slide="3">
+                                <div class="news-aside-slider__progress-fill"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="main-page-dark">
+    <div class="container">
+        <div class="main-checks">
+            <div class="main-checks__header">
+                <div class="main-checks__title">Проверки</div>
+                <div class="slider-nav">
+                    <div class="slider-nav__btn slider-nav__btn--dark-blue main-checks-slider-prev">
+                        <svg class="slider-nav__icon">
+                            <use href="#icon-slider-left"></use>
+                        </svg>
+                    </div>
+                    <div class="slider-nav__btn slider-nav__btn--dark-blue main-checks-slider-next">
+                        <svg class="slider-nav__icon">
+                            <use href="#icon-slider-right"></use>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper main-checks-slider">
+                <div class="swiper-wrapper main-checks__container">
+                    <div class="swiper-slide main-checks-card">
+                        <div class="category-date">
+                            <div class="category-date__category">
+                                проверки
+                            </div>
+                            <div class="category-date__date">
+                                17 июля 2025
+                            </div>
+                        </div>
+                        <div class="main-checks-card__title">
+                            Счетная палата: около половины автоматических пунктов весогабаритного контроля транспортных
+                            средств не работают
+                        </div>
+                        <div class="main-checks-card__description">
+                            Автоматические пункты весогабаритного контроля транспортных средств используются
+                            недостаточно эффективно
+                        </div>
+                        <div class="main-checks-card__author">
+                            <div class="main-checks-card__author-photo">
+                                <img src="/assets/images/main-author-photo.png" alt="author-photo">
+                            </div>
+                            <div class="main-checks-card__author-info">
+                                <div class="main-checks-card__author-name">
+                                    Богомолов Валерий Николаевич
+                                </div>
+                                <div class="main-checks-card__author-role">
+                                    Аудитор
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide main-checks-card">
+                        <div class="category-date">
+                            <div class="category-date__category">
+                                проверки
+                            </div>
+                            <div class="category-date__date">
+                                15 июля 2025
+                            </div>
+                        </div>
+                        <div class="main-checks-card__title">
+                            Контроль исполнения федерального бюджета за I полугодие 2025 года
+                        </div>
+                        <div class="main-checks-card__description">
+                            Оперативный контроль за ходом исполнения федерального бюджета, включая анализ доходов и
+                            расходов бюджетной системы.
+                        </div>
+                        <div class="main-checks-card__author">
+                            <div class="main-checks-card__author-photo">
+                                <img src="/assets/images/main-author-photo.png" alt="author-photo">
+                            </div>
+                            <div class="main-checks-card__author-info">
+                                <div class="main-checks-card__author-name">
+                                    Трубникова Татьяна Георгиевна
+                                </div>
+                                <div class="main-checks-card__author-role">
+                                    Заместитель Председателя
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide main-checks-card">
+                        <div class="category-date">
+                            <div class="category-date__category">
+                                проверки
+                            </div>
+                            <div class="category-date__date">
+                                12 июля 2025
+                            </div>
+                        </div>
+                        <div class="main-checks-card__title">
+                            Аудит эффективности расходов на национальные проекты
+                        </div>
+                        <div class="main-checks-card__description">
+                            Комплексная проверка эффективности использования средств федерального бюджета на реализацию
+                            национальных проектов.
+                        </div>
+                        <div class="main-checks-card__author">
+                            <div class="main-checks-card__author-photo">
+                                <img src="/assets/images/main-author-photo.png" alt="author-photo">
+                            </div>
+                            <div class="main-checks-card__author-info">
+                                <div class="main-checks-card__author-name">
+                                    Орлова Светлана Юрьевна
+                                </div>
+                                <div class="main-checks-card__author-role">
+                                    Аудитор
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide main-checks-card">
+                        <div class="category-date">
+                            <div class="category-date__category">
+                                проверки
+                            </div>
+                            <div class="category-date__date">
+                                10 июля 2025
+                            </div>
+                        </div>
+                        <div class="main-checks-card__title">
+                            Проверка эффективности использования средств на социальную поддержку
+                        </div>
+                        <div class="main-checks-card__description">
+                            Анализ целевого и эффективного использования бюджетных средств на реализацию мер социальной
+                            поддержки граждан.
+                        </div>
+                        <div class="main-checks-card__author">
+                            <div class="main-checks-card__author-photo">
+                                <img src="/assets/images/main-author-photo.png" alt="author-photo">
+                            </div>
+                            <div class="main-checks-card__author-info">
+                                <div class="main-checks-card__author-name">
+                                    Кудрин Алексей Леонидович
+                                </div>
+                                <div class="main-checks-card__author-role">
+                                    Председатель
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide main-checks-card">
+                        <div class="category-date">
+                            <div class="category-date__category">
+                                проверки
+                            </div>
+                            <div class="category-date__date">
+                                8 июля 2025
+                            </div>
+                        </div>
+                        <div class="main-checks-card__title">
+                            Контроль реализации программ цифровизации государственных услуг
+                        </div>
+                        <div class="main-checks-card__description">
+                            Мониторинг хода реализации программ цифровой трансформации государственного управления и
+                            предоставления услуг гражданам.
+                        </div>
+                        <div class="main-checks-card__author">
+                            <div class="main-checks-card__author-photo">
+                                <img src="/assets/images/main-author-photo.png" alt="author-photo">
+                            </div>
+                            <div class="main-checks-card__author-info">
+                                <div class="main-checks-card__author-name">
+                                    Мень Михаил Александрович
+                                </div>
+                                <div class="main-checks-card__author-role">
+                                    Аудитор
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide main-checks-card">
+                        <div class="category-date">
+                            <div class="category-date__category">
+                                проверки
+                            </div>
+                            <div class="category-date__date">
+                                5 июля 2025
+                            </div>
+                        </div>
+                        <div class="main-checks-card__title">
+                            Аудит государственного долга и долговой устойчивости
+                        </div>
+                        <div class="main-checks-card__description">
+                            Проверка состояния и структуры государственного долга Российской Федерации, анализ долговой
+                            устойчивости.
+                        </div>
+                        <div class="main-checks-card__author">
+                            <div class="main-checks-card__author-photo">
+                                <img src="/assets/images/main-author-photo.png" alt="author-photo">
+                            </div>
+                            <div class="main-checks-card__author-info">
+                                <div class="main-checks-card__author-name">
+                                    Жарова Елена Владимировна
+                                </div>
+                                <div class="main-checks-card__author-role">
+                                    Аудитор
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="main-checks__footer">
+                <div class="btn btn-for-dark main-checks__btn-all">Все проверки сп рф</div>
+                <div class="swiper-pagination swiper-pagination--dark main-checks-pagination"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="main-page">
+    <div class="container">
+        <div class="main-page__content">
+            <div class="main-audit">
+                <div class="category-date">
+                    <div class="category-date__category category-date__category--dot">
+                        аудит федерального бюджета
+                    </div>
+                    <div class="category-date__date">
+                        30 июня 2025
+                    </div>
+                </div>
+                <div class="main-audit__title">
+                    Исполнение Федерального бюджета 2024
+                </div>
+                <div class="main-audit__description">
+                    Счетная палата представляет заключение на отчет Правительства<br>
+                    об исполнении федерального бюджета за 2024 год.
+                </div>
+                <div class="main-audit-slider">
+                    <div class="main-audit-slider__header">
+                        <div class="main-audit-slider__category">
+                            <div class="btn btn-blue-sky">Доходы</div>
+                            <div class="btn btn-light-gray">Расходы</div>
+                            <div class="btn btn-light-gray">Государственные программы</div>
+                            <div class="btn btn-light-gray">Расходы на капитальные вложения</div>
+                        </div>
+                        <div class="slider-nav">
+                            <div class="slider-nav__btn slider-nav__btn--blue main-audit-slider-prev">
+                                <svg class="slider-nav__icon">
+                                    <use href="#icon-slider-left"></use>
+                                </svg>
+                            </div>
+                            <div class="slider-nav__btn slider-nav__btn--blue main-audit-slider-next">
+                                <svg class="slider-nav__icon">
+                                    <use href="#icon-slider-right"></use>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper main-audit-slider-block">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="main-audit-slider__slide-title">
+                                    Уровень нефтегазовых и ненефтегазовых доходов в общем <br>
+                                    объеме поступлений в 2020-2024 годах, млрд рублей
+                                </div>
+                                <div class="main-audit-slider__slide-graph">
+                                    <img src="/assets/images/main-graph.png" alt="main-graph">
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="main-audit-slider__slide-title">
+                                    Уровень нефтегазовых и ненефтегазовых доходов в общем <br>
+                                    объеме поступлений в 2020-2024 годах, млрд рублей
+                                </div>
+                                <div class="main-audit-slider__slide-graph">
+                                    <img src="/assets/images/main-graph.png" alt="main-graph">
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="main-audit-slider__slide-title">
+                                    Уровень нефтегазовых и ненефтегазовых доходов в общем <br>
+                                    объеме поступлений в 2020-2024 годах, млрд рублей
+                                </div>
+                                <div class="main-audit-slider__slide-graph">
+                                    <img src="/assets/images/main-graph.png" alt="main-graph">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="main-audit-slider__footer">
+                        <div class="swiper-pagination main-audit-slider-pagination"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="main-report">
+                <div class="main-report__content">
+                    <div class="category-date">
+                        <div class="category-date__category">
+                            Годовой отчет
+                        </div>
+                        <div class="category-date__date">
+                            30 июня 2025
+                        </div>
+                    </div>
+                    <div class="main-report__title">
+                        Отчет о работе в 2024 году
+                    </div>
+                    <div class="main-report__description">
+                        Годовой отчет состоит из сводной части, содержащей общие данные, характеризующие работу Счетной палаты в целом, их анализ, и отчетов о работе направлений деятельности.
+                    </div>
+                    <div class="main-report__btn-all">
+                        <a href="#" class="btn btn-blue-sky">
+                            Отчет о работе СП РФ
+                        </a>
+                    </div>
+                </div>
+                <div class="main-report__graph">
+                    <img src="/assets/images/main-graph-mini.png" alt="main-graph-mini">
+                </div>
+            </div>
+        </div>
+        <div class="main-page__aside">
+            <div class="news-aside">
+                <div class="news-aside__item">
+                    <a href="#" class="news-aside__item-title">
+                        Бюджет – 2024: Счетная палата признала достоверным отчет Правительства об исполнении
+                        федерального бюджета за 2024 год
+                    </a>
+                    <div class="news-aside__item-image">
+                        <img src="/assets/images/main-news-image.png" alt="main-banner">
+                    </div>
+                    <div class="category-date">
+                        <div class="category-date__category">
+                            Новости
+                        </div>
+                        <div class="category-date__date">
+                            17 июля 2025
+                        </div>
+                    </div>
+                </div>
+                <div class="news-aside__item">
+                    <a href="#" class="news-aside__item-title">
+                        Бюджет – 2024: Счетная палата признала достоверным отчет Правительства об исполнении
+                        федерального бюджета за 2024 год
+                    </a>
+                    <div class="category-date">
+                        <div class="category-date__category">
+                            Новости
+                        </div>
+                        <div class="category-date__date">
+                            17 июля 2025
+                        </div>
+                    </div>
+                </div>
+                <div class="news-aside__item">
+                    <a href="#" class="news-aside__item-title">
+                        Бюджет – 2024: Счетная палата признала достоверным отчет Правительства об исполнении
+                        федерального бюджета за 2024 год
+                    </a>
+                    <div class="category-date">
+                        <div class="category-date__category">
+                            Новости
+                        </div>
+                        <div class="category-date__date">
+                            17 июля 2025
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

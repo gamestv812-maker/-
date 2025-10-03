@@ -1,0 +1,64 @@
+@use '../../../scss/variables' as *;
+@use '../../../scss/mixins' as *;
+
+.main-audit {
+  padding-left: 32px;
+  border-left: 1px solid $dark-blue;
+
+  .category-date {
+    margin-bottom: 32px;
+  }
+
+  &__title {
+    margin-bottom: 20px;
+    font-size: 36px;
+    font-weight: 470;
+    line-height: 41px;
+    letter-spacing: -2%;
+    color: $dark-blue;
+  }
+
+  &__description {
+    font-size: 21px;
+    font-weight: 400;
+    line-height: 26px;
+    letter-spacing: -2%;
+    color: $dark-blue;
+  }
+}
+
+.main-audit-slider {
+  margin-top: 92px;
+
+  &__header {
+    @include flex(center, space-between);
+    gap: 20px;
+  }
+
+  &__category {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+
+    .btn {
+      width: fit-content;
+    }
+  }
+
+  &-block {
+    margin-top: 32px;
+  }
+
+  &__slide-title {
+    font-size: 21px;
+    font-weight: 400;
+    line-height: 26px;
+    letter-spacing: -2%;
+    color: $dark-blue;
+  }
+
+  &__footer {
+    position: relative;
+    height: 38px;
+  }
+}

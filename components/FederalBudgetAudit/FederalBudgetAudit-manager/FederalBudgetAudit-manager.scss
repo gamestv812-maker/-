@@ -1,0 +1,38 @@
+.manager {
+    max-width: 630px;
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
+    color:#161333;
+    margin: 0 auto;
+    padding: 120px 0;
+
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+    }
+    &__title {
+        font-size: 22px;
+        line-height: 30px;
+        letter-spacing: -0.44px;
+    }
+    &__text {
+        font-size: 18px;
+        line-height: 26px;
+        letter-spacing: -0.36px;
+    }
+    &__button {
+        display: flex;
+        gap: 64px;
+        background-color: #E8F6FF;
+        padding: 32px;
+
+        &__text {
+            width: 100%;
+            font-size: 18px;
+            line-height: 26px;
+            letter-spacing: -0.36px;
+        }
+    }
+}

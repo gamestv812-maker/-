@@ -1,0 +1,124 @@
+@use '../../../scss/variables' as *;
+@use '../../../scss/mixins' as *;
+
+.main_page {
+    padding-top: 40px;
+
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: 80px;
+    }
+    &__content-btn {
+        padding: 18px 120px;
+        height: 58px;
+    }
+}
+
+.auditing-card {
+    display: flex;
+    flex-direction: column;
+    padding-top: 24px;
+    border-top: 1.5px solid rgba(22, 19, 51, 0.16);
+
+    &__item {
+        max-width: 630px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 64px;
+    }
+}
+
+.auditing-text {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    &__tag {
+        display: flex;
+        gap: 10px;
+        font-size: 15px;
+        line-height: 22px;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.3px;
+        color: #161333;
+    }
+    &__tag-name {
+        color: #3D61F3;
+    }
+    
+    &__des {
+        color: #161333;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+    &__des-title {
+        font-size: 28px;
+        line-height: 34px;;
+        font-weight: 500;
+        letter-spacing: -0.56px;
+    }
+    &__des-par {
+        max-width: 630px;
+        font-size: 18px;
+        line-height: 26px;
+        letter-spacing: -0.36px;
+    }
+}
+
+.download-list {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    max-width: 630px;
+
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+    &__item {
+        border-top: 1.5px solid rgba(22, 19, 51, 0.16);
+        padding-top: 16px;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+    &__item-text {
+        max-width: 630px;
+        font-size: 18px;
+        line-height: 26px;
+        letter-spacing: -0.36px;
+        color: #161333;
+    }
+    &__item-content {
+        display: flex;
+        gap: 32px;
+        font-size: 15px;
+        font-weight: 500;
+        line-height: 22px;
+        text-transform: uppercase;
+        color: #161333;
+
+        &__button {
+            display: flex;
+            gap: 8px;
+            color: #3D61F3;
+        }
+        &__tag {
+            display: flex;
+            gap: 8px;
+        }
+    }
+
+    &__btn {
+        width: 172px;
+    }
+}
+.download-list.none {
+    display: none;
+}
